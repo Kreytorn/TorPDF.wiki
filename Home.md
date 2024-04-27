@@ -1,6 +1,6 @@
 Welcome to the TorPDF wiki!
 
-![TorPDF Logo](https://github.com/Kreytorn/TorPDF/blob/main/torpdf_logo.jpg)
+![TorPDF Logo](https://github.com/Kreytorn/TorPDF/blob/main/Torpdf_logo.jpg)
 
 # OVERVIEW
 Here you'll find documentation on a variety of topics for TorpDF.
